@@ -1,0 +1,7 @@
+Transform your mindset and boost your well-being with GratitudeLog — the simplest, most beautiful way to build a daily gratitude practice. Research consistently shows that writing down what you're thankful for reduces stress, improves sleep, and increases overall life satisfaction. GratitudeLog makes it effortless to start and maintain this life-changing habit.
+
+Every day, GratitudeLog invites you to capture three things you're grateful for and check in with how you're feeling. The thoughtful design keeps the focus on reflection rather than complexity — no cluttered menus, no distractions. Just you and your thoughts. In less than two minutes you'll log an entry, and over time you'll build a rich record of the good things in your life.
+
+Watch your progress come alive with our GitHub-inspired activity heatmap and mood trend charts powered by Swift Charts. See your streaks grow, discover patterns in your emotional well-being, and celebrate consistency with streak milestones. The home screen widget keeps your gratitude practice top of mind — your daily prompt and streak counter are always one glance away, even without opening the app.
+
+Premium subscribers unlock unlimited entries, the full historical heatmap, detailed mood analytics, and custom notification scheduling. Start free with your first seven entries and upgrade whenever you're ready to make gratitude a permanent part of your daily routine.

@@ -1,0 +1,691 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00279CE7F82BEFFB0CE295EC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4975F121FC9D370D6875A539 /* Assets.xcassets */; };
+		08944D17C00664D24D8BCD86 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 42375AAFF6200D759822653B /* DesignSystem.swift */; };
+		2C2D89D640A5978721D3042F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2A093DDDAFEF3A52CAFB156 /* SettingsView.swift */; };
+		2DC04B8711A8620D8F918333 /* PomodoroFlowWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 26C1B61AC5AC411A7497C9A4 /* PomodoroFlowWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		32BD05952690433A33E2F8E2 /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FA5D598B00DFB0A3F10F1E4 /* StatsView.swift */; };
+		357F318C7130BB970063C764 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 209A2807077FA61AB8E55C0E /* Foundation.framework */; };
+		38667494788604010B8F0662 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F921F130B3999ABA0C1264B /* PaywallView.swift */; };
+		406DD62A8F9BDF5427592B54 /* PomodoroFlowUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86CBB14A5A10E8B2FEBB53AE /* PomodoroFlowUITests.swift */; };
+		44B3DAE44E59D874627D3600 /* PomodoroSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AE2063F2D86AE814E9D69D1 /* PomodoroSession.swift */; };
+		552477B01DFF1932BF4C19AE /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85AD99F01CD2478C9E1D5061 /* DashboardView.swift */; };
+		5E7DBBAD5920378E0BB3A17D /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7831124806826DDEA3EF1A83 /* AppTypography.swift */; };
+		68C9F73DE4431B7A5E7F1803 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E27A87ED36BD6DDC0CB93BCF /* OnboardingView.swift */; };
+		7690AE178E60C55C22475AFE /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C06E258A8FEE9AFA062A433 /* StoreKitManager.swift */; };
+		8C49E943F6C12FB459EECE5F /* PomodoroFlowApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6754F316460EC35CF311B1F0 /* PomodoroFlowApp.swift */; };
+		8D4E077862E73F6E8BFA04B8 /* TimerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6940B9BE6BF44B4FA5DDFD60 /* TimerView.swift */; };
+		95D04815077D9273E56006E3 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC5749C7DB4D836F92E46DA0 /* NotificationManager.swift */; };
+		9F8A05F39571277F2D85FE9D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4012B209622637650F3947A4 /* Assets.xcassets */; };
+		B984B6A38115AF9B76103DA3 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA567FD2BB2C4F3C132B1C86 /* AppSettings.swift */; };
+		C4E90C669ADDBA5A701B94B4 /* SessionLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7DF934D0ABC30DB1FE20102 /* SessionLogView.swift */; };
+		D7CF3DC748899F7337D3D90C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 205F0D1CAA50E61421E38368 /* ContentView.swift */; };
+		DEE1DC64BF4AEB5EF221C1D4 /* AudioManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E59372738DAFB7FE2FFE1C6 /* AudioManager.swift */; };
+		E4965C48C8876875B0F3359E /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 12D83FDFA56CDF20BBCD37E3 /* Theme.swift */; };
+		E6AF41595777A1E91420414F /* TimerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C4ED94D15B36A3C2B546B50 /* TimerViewModel.swift */; };
+		F185E7474423C540CB23BB82 /* PomodoroFlowWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE61192433259A0034D7F60C /* PomodoroFlowWidget.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1DD35CF03C6DEDAC34BB7118 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F8AABEB7341D1409598C408 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98E33F1DF298EAA30A39D733;
+			remoteInfo = PomodoroFlow;
+		};
+		3F3EC1B760FA910200A8DD69 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5F8AABEB7341D1409598C408 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 89092E4802B5CE31572B19A0;
+			remoteInfo = PomodoroFlowWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		122A0ECC1C0034A22A509BAD /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2DC04B8711A8620D8F918333 /* PomodoroFlowWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		00425C6B979E3CB111573202 /* PomodoroFlow.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PomodoroFlow.entitlements; sourceTree = "<group>"; };
+		0C06E258A8FEE9AFA062A433 /* StoreKitManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreKitManager.swift; sourceTree = "<group>"; };
+		12D83FDFA56CDF20BBCD37E3 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		13B8CF86A786A9CAD24A1E18 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1AE2063F2D86AE814E9D69D1 /* PomodoroSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroSession.swift; sourceTree = "<group>"; };
+		205F0D1CAA50E61421E38368 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		209A2807077FA61AB8E55C0E /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		26C1B61AC5AC411A7497C9A4 /* PomodoroFlowWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = PomodoroFlowWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		4012B209622637650F3947A4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		42375AAFF6200D759822653B /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		4975F121FC9D370D6875A539 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6754F316460EC35CF311B1F0 /* PomodoroFlowApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroFlowApp.swift; sourceTree = "<group>"; };
+		6940B9BE6BF44B4FA5DDFD60 /* TimerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerView.swift; sourceTree = "<group>"; };
+		6A50460E9A81ADAF70CBCE24 /* PomodoroFlowUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PomodoroFlowUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FA5D598B00DFB0A3F10F1E4 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		7831124806826DDEA3EF1A83 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		7C4ED94D15B36A3C2B546B50 /* TimerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerViewModel.swift; sourceTree = "<group>"; };
+		7F921F130B3999ABA0C1264B /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		85AD99F01CD2478C9E1D5061 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		86CBB14A5A10E8B2FEBB53AE /* PomodoroFlowUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PomodoroFlowUITests.swift; path = ./PomodoroFlowUITests/PomodoroFlowUITests.swift; sourceTree = "<group>"; };
+		8E59372738DAFB7FE2FFE1C6 /* AudioManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioManager.swift; sourceTree = "<group>"; };
+		9F7533D79E3D4BE92EF0BA1E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A2A093DDDAFEF3A52CAFB156 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A6795E20A241D8266FE56244 /* PomodoroFlowWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = PomodoroFlowWidget.entitlements; sourceTree = "<group>"; };
+		AC5749C7DB4D836F92E46DA0 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		C0953D80D13C70C12E2C9406 /* PomodoroFlow.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = PomodoroFlow.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CA567FD2BB2C4F3C132B1C86 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		E27A87ED36BD6DDC0CB93BCF /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		EE61192433259A0034D7F60C /* PomodoroFlowWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PomodoroFlowWidget.swift; sourceTree = "<group>"; };
+		F7DF934D0ABC30DB1FE20102 /* SessionLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionLogView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B5692A44B8C873CF8A460E73 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				357F318C7130BB970063C764 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3B9BC4078F24F97941B0F800 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7D19F9D28B75CD18E673CAC0 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3F1C8049F03D3EEDB3718052 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				4975F121FC9D370D6875A539 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		517B44B9C18946C63CFA7ABC /* PomodoroFlow */ = {
+			isa = PBXGroup;
+			children = (
+				7831124806826DDEA3EF1A83 /* AppTypography.swift */,
+				205F0D1CAA50E61421E38368 /* ContentView.swift */,
+				42375AAFF6200D759822653B /* DesignSystem.swift */,
+				13B8CF86A786A9CAD24A1E18 /* Info.plist */,
+				00425C6B979E3CB111573202 /* PomodoroFlow.entitlements */,
+				6754F316460EC35CF311B1F0 /* PomodoroFlowApp.swift */,
+				12D83FDFA56CDF20BBCD37E3 /* Theme.swift */,
+				A1665C6A328DE6B5A95A19BA /* Models */,
+				3F1C8049F03D3EEDB3718052 /* Resources */,
+				AE4627EEA93FC1DA40D1AD8E /* Services */,
+				5875979EDB9AB00766D83758 /* ViewModels */,
+				77CE2D5E3D9DC1331A1355CE /* Views */,
+			);
+			path = PomodoroFlow;
+			sourceTree = "<group>";
+		};
+		55BDF2EF69717E78AA881F0A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C0953D80D13C70C12E2C9406 /* PomodoroFlow.app */,
+				26C1B61AC5AC411A7497C9A4 /* PomodoroFlowWidget.appex */,
+				6A50460E9A81ADAF70CBCE24 /* PomodoroFlowUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5875979EDB9AB00766D83758 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				0C06E258A8FEE9AFA062A433 /* StoreKitManager.swift */,
+				7C4ED94D15B36A3C2B546B50 /* TimerViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		59EE9DF1E682A3BC2DA11B1A /* PomodoroFlowUITests */ = {
+			isa = PBXGroup;
+			children = (
+				86CBB14A5A10E8B2FEBB53AE /* PomodoroFlowUITests.swift */,
+			);
+			name = PomodoroFlowUITests;
+			path = PomodoroFlowUITests;
+			sourceTree = "<group>";
+		};
+		77CE2D5E3D9DC1331A1355CE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				85AD99F01CD2478C9E1D5061 /* DashboardView.swift */,
+				E27A87ED36BD6DDC0CB93BCF /* OnboardingView.swift */,
+				7F921F130B3999ABA0C1264B /* PaywallView.swift */,
+				F7DF934D0ABC30DB1FE20102 /* SessionLogView.swift */,
+				A2A093DDDAFEF3A52CAFB156 /* SettingsView.swift */,
+				6FA5D598B00DFB0A3F10F1E4 /* StatsView.swift */,
+				6940B9BE6BF44B4FA5DDFD60 /* TimerView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		7D19F9D28B75CD18E673CAC0 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				209A2807077FA61AB8E55C0E /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		A1665C6A328DE6B5A95A19BA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CA567FD2BB2C4F3C132B1C86 /* AppSettings.swift */,
+				1AE2063F2D86AE814E9D69D1 /* PomodoroSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AE4627EEA93FC1DA40D1AD8E /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				8E59372738DAFB7FE2FFE1C6 /* AudioManager.swift */,
+				AC5749C7DB4D836F92E46DA0 /* NotificationManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		C1217B082D351D6C8B1910F7 /* PomodoroFlowWidget */ = {
+			isa = PBXGroup;
+			children = (
+				4012B209622637650F3947A4 /* Assets.xcassets */,
+				9F7533D79E3D4BE92EF0BA1E /* Info.plist */,
+				A6795E20A241D8266FE56244 /* PomodoroFlowWidget.entitlements */,
+				EE61192433259A0034D7F60C /* PomodoroFlowWidget.swift */,
+			);
+			path = PomodoroFlowWidget;
+			sourceTree = "<group>";
+		};
+		F014FB260CDEA986C8EB0541 = {
+			isa = PBXGroup;
+			children = (
+				517B44B9C18946C63CFA7ABC /* PomodoroFlow */,
+				C1217B082D351D6C8B1910F7 /* PomodoroFlowWidget */,
+				55BDF2EF69717E78AA881F0A /* Products */,
+				3B9BC4078F24F97941B0F800 /* Frameworks */,
+				59EE9DF1E682A3BC2DA11B1A /* PomodoroFlowUITests */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		89092E4802B5CE31572B19A0 /* PomodoroFlowWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDE21D3E16E8EBEF65E40DCD /* Build configuration list for PBXNativeTarget "PomodoroFlowWidget" */;
+			buildPhases = (
+				33D4D5E4753F3C9435558FB3 /* Sources */,
+				83E88CCBA0507F701EB185D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PomodoroFlowWidget;
+			productName = PomodoroFlowWidget;
+			productReference = 26C1B61AC5AC411A7497C9A4 /* PomodoroFlowWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		98E33F1DF298EAA30A39D733 /* PomodoroFlow */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4CB2B8B503BD080BC0880638 /* Build configuration list for PBXNativeTarget "PomodoroFlow" */;
+			buildPhases = (
+				E0DC17285E4571802ADE6EC6 /* Sources */,
+				60D6744F37FEF180D393C659 /* Resources */,
+				122A0ECC1C0034A22A509BAD /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A7E5F574F937ABC613FB5596 /* PBXTargetDependency */,
+			);
+			name = PomodoroFlow;
+			productName = PomodoroFlow;
+			productReference = C0953D80D13C70C12E2C9406 /* PomodoroFlow.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F6809EDA5DA15EC8E02CA3A1 /* PomodoroFlowUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D1067B173D5FFEA360C489D4 /* Build configuration list for PBXNativeTarget "PomodoroFlowUITests" */;
+			buildPhases = (
+				114F0DD7092BEC4CA3C641D8 /* Sources */,
+				B5692A44B8C873CF8A460E73 /* Frameworks */,
+				2CB72EDA3F540B599002E3D8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09BECC7F058B590913ADC261 /* PBXTargetDependency */,
+			);
+			name = PomodoroFlowUITests;
+			productName = PomodoroFlowUITests;
+			productReference = 6A50460E9A81ADAF70CBCE24 /* PomodoroFlowUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5F8AABEB7341D1409598C408 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					89092E4802B5CE31572B19A0 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					98E33F1DF298EAA30A39D733 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 5BBB2DB621B91278878126E1 /* Build configuration list for PBXProject "PomodoroFlow" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F014FB260CDEA986C8EB0541;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 55BDF2EF69717E78AA881F0A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				98E33F1DF298EAA30A39D733 /* PomodoroFlow */,
+				89092E4802B5CE31572B19A0 /* PomodoroFlowWidget */,
+				F6809EDA5DA15EC8E02CA3A1 /* PomodoroFlowUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2CB72EDA3F540B599002E3D8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		60D6744F37FEF180D393C659 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				00279CE7F82BEFFB0CE295EC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83E88CCBA0507F701EB185D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9F8A05F39571277F2D85FE9D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		114F0DD7092BEC4CA3C641D8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				406DD62A8F9BDF5427592B54 /* PomodoroFlowUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33D4D5E4753F3C9435558FB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F185E7474423C540CB23BB82 /* PomodoroFlowWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E0DC17285E4571802ADE6EC6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B984B6A38115AF9B76103DA3 /* AppSettings.swift in Sources */,
+				5E7DBBAD5920378E0BB3A17D /* AppTypography.swift in Sources */,
+				DEE1DC64BF4AEB5EF221C1D4 /* AudioManager.swift in Sources */,
+				D7CF3DC748899F7337D3D90C /* ContentView.swift in Sources */,
+				552477B01DFF1932BF4C19AE /* DashboardView.swift in Sources */,
+				08944D17C00664D24D8BCD86 /* DesignSystem.swift in Sources */,
+				95D04815077D9273E56006E3 /* NotificationManager.swift in Sources */,
+				68C9F73DE4431B7A5E7F1803 /* OnboardingView.swift in Sources */,
+				38667494788604010B8F0662 /* PaywallView.swift in Sources */,
+				8C49E943F6C12FB459EECE5F /* PomodoroFlowApp.swift in Sources */,
+				44B3DAE44E59D874627D3600 /* PomodoroSession.swift in Sources */,
+				C4E90C669ADDBA5A701B94B4 /* SessionLogView.swift in Sources */,
+				2C2D89D640A5978721D3042F /* SettingsView.swift in Sources */,
+				32BD05952690433A33E2F8E2 /* StatsView.swift in Sources */,
+				7690AE178E60C55C22475AFE /* StoreKitManager.swift in Sources */,
+				E4965C48C8876875B0F3359E /* Theme.swift in Sources */,
+				8D4E077862E73F6E8BFA04B8 /* TimerView.swift in Sources */,
+				E6AF41595777A1E91420414F /* TimerViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		09BECC7F058B590913ADC261 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PomodoroFlow;
+			target = 98E33F1DF298EAA30A39D733 /* PomodoroFlow */;
+			targetProxy = 1DD35CF03C6DEDAC34BB7118 /* PBXContainerItemProxy */;
+		};
+		A7E5F574F937ABC613FB5596 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 89092E4802B5CE31572B19A0 /* PomodoroFlowWidget */;
+			targetProxy = 3F3EC1B760FA910200A8DD69 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1B16AE15E0514437E4A853A0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PomodoroFlow/PomodoroFlow.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = PomodoroFlow/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		352F3483909BA22FEBD598B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PomodoroFlowWidget/PomodoroFlowWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = PomodoroFlowWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6D03BFC0C3C347EE5B2AEDBD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				PRODUCT_NAME = PomodoroFlowUITests;
+				TEST_TARGET_NAME = PomodoroFlow;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		758B26909C6B8F157368EDC2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		BA3B7FE2C6A2CC52FAAC0000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		C1973C960E53E49EA5146BDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = PomodoroFlow/PomodoroFlow.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = PomodoroFlow/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D94491026FC615EEFCC611E4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = PomodoroFlowWidget/PomodoroFlowWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = PomodoroFlowWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		FD611079CC58421FACF44EEA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.pomodoroflow.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				PRODUCT_NAME = PomodoroFlowUITests;
+				TEST_TARGET_NAME = PomodoroFlow;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4CB2B8B503BD080BC0880638 /* Build configuration list for PBXNativeTarget "PomodoroFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1B16AE15E0514437E4A853A0 /* Debug */,
+				C1973C960E53E49EA5146BDF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		5BBB2DB621B91278878126E1 /* Build configuration list for PBXProject "PomodoroFlow" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BA3B7FE2C6A2CC52FAAC0000 /* Debug */,
+				758B26909C6B8F157368EDC2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		D1067B173D5FFEA360C489D4 /* Build configuration list for PBXNativeTarget "PomodoroFlowUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6D03BFC0C3C347EE5B2AEDBD /* Release */,
+				FD611079CC58421FACF44EEA /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FDE21D3E16E8EBEF65E40DCD /* Build configuration list for PBXNativeTarget "PomodoroFlowWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				352F3483909BA22FEBD598B2 /* Debug */,
+				D94491026FC615EEFCC611E4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5F8AABEB7341D1409598C408 /* Project object */;
+}

@@ -1,0 +1,650 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		061162DB5F67857669001492 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FB9E27C9B475FFE0B4D6B380 /* Foundation.framework */; };
+		10AD1665F69221424EF12B96 /* GratitudeLogUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED1D98D3E9B1B6BFA1533BC /* GratitudeLogUITests.swift */; };
+		13AB97F3218DA3333CA48E7C /* GratitudeLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CE658FC3046EE078FF018E2 /* GratitudeLogApp.swift */; };
+		1DFCD256EF54F667F7F8DC59 /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE442A7B6628F80EB486EAE0 /* TodayView.swift */; };
+		2997F835A9F37165CE8D37F5 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E3C9493C99E62C45C666C0 /* SettingsView.swift */; };
+		345A0DC089255735B0DEB3E2 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 025405BAEDA1E53AC1348B13 /* HistoryView.swift */; };
+		39A9C682603DC4F5155F97A4 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8EF3E48324903F2BD7384A61 /* ContentView.swift */; };
+		456EBCB1BF1A9FEA8AC21D90 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7189F2501D4436EE22BF451A /* Theme.swift */; };
+		6995851B082E6710BF0DD5FF /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 524DD7CB3AE2232F5AFB3AEF /* PaywallView.swift */; };
+		A77A0342A89B726766ADAD83 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC15C82EF13866E78EAF3491 /* Assets.xcassets */; };
+		AE5AC6004C580BA430944A53 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AA345B899979A4F5B9D3D25 /* AppTypography.swift */; };
+		AF6B2D2E434F8600A14CD845 /* GratitudeLogWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 045C683B10ECF1F574B3E0B0 /* GratitudeLogWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		CF836E4B6606FEF404AF5AE0 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E244870190A8F5AEAC9C9B75 /* OnboardingView.swift */; };
+		D0271A841C4199AC391B2FD5 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 105E6B64528E8C23EBF153AA /* EntryDetailView.swift */; };
+		D4E916F168E22ECF66714AB7 /* JournalViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C523AA1A5C814C2A09E2A71A /* JournalViewModel.swift */; };
+		DB0FD6D13D3DD479507BF9EF /* Mood.swift in Sources */ = {isa = PBXBuildFile; fileRef = 012F2495BD8CE67B2FDF4E53 /* Mood.swift */; };
+		DDCB2190B23FBC1E80283E0A /* GratitudeWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F177F37D50AC6F1DEF870A8 /* GratitudeWidgetBundle.swift */; };
+		DF2587C802EECAC6AA8CBC03 /* StoreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C76FAE19F076600005924A1 /* StoreViewModel.swift */; };
+		E12D83CC92DDB7E69205E9CE /* GratitudeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8FB35A4F8703E31F06E305F5 /* GratitudeWidget.swift */; };
+		E84FA02F7220893FD3FDDF8C /* StatsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90A8FA8902ABC22A18F148C2 /* StatsView.swift */; };
+		E8A1487E7A98D4B9937D0145 /* GratitudeEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46431DBC3D6EF094325F11C1 /* GratitudeEntry.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		42A048408BFFE9A79F868834 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 85DD491152AB60C6634F479B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 728553ECBA5A1DC9A6481B7B;
+			remoteInfo = GratitudeLogWidget;
+		};
+		C69CF9D4696AEDAAC23E1A78 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 85DD491152AB60C6634F479B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 48F2D1ED33027201FC1BE1CF;
+			remoteInfo = GratitudeLog;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9806CFCCDDE08EF50D69FF19 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				AF6B2D2E434F8600A14CD845 /* GratitudeLogWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		012F2495BD8CE67B2FDF4E53 /* Mood.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mood.swift; sourceTree = "<group>"; };
+		025405BAEDA1E53AC1348B13 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		045C683B10ECF1F574B3E0B0 /* GratitudeLogWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GratitudeLogWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		0AA345B899979A4F5B9D3D25 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		105E6B64528E8C23EBF153AA /* EntryDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		1C76FAE19F076600005924A1 /* StoreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreViewModel.swift; sourceTree = "<group>"; };
+		29E3C9493C99E62C45C666C0 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2D52AEB59FF1B29488BC9481 /* GratitudeLogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GratitudeLogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		46431DBC3D6EF094325F11C1 /* GratitudeEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeEntry.swift; sourceTree = "<group>"; };
+		523FFA7A25F8F218ECB55AD6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		524DD7CB3AE2232F5AFB3AEF /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		6CE658FC3046EE078FF018E2 /* GratitudeLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeLogApp.swift; sourceTree = "<group>"; };
+		7189F2501D4436EE22BF451A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		8EF3E48324903F2BD7384A61 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8FB35A4F8703E31F06E305F5 /* GratitudeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeWidget.swift; sourceTree = "<group>"; };
+		907BA6CC070D8022C3229981 /* GratitudeLog.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GratitudeLog.entitlements; sourceTree = "<group>"; };
+		90A8FA8902ABC22A18F148C2 /* StatsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatsView.swift; sourceTree = "<group>"; };
+		9ED1D98D3E9B1B6BFA1533BC /* GratitudeLogUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GratitudeLogUITests.swift; path = ./GratitudeLogUITests/GratitudeLogUITests.swift; sourceTree = "<group>"; };
+		9F177F37D50AC6F1DEF870A8 /* GratitudeWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GratitudeWidgetBundle.swift; sourceTree = "<group>"; };
+		BC15C82EF13866E78EAF3491 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C523AA1A5C814C2A09E2A71A /* JournalViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalViewModel.swift; sourceTree = "<group>"; };
+		D707FE8FE16A2EF6957D7420 /* GratitudeLog.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GratitudeLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E244870190A8F5AEAC9C9B75 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E27530EBD73DA91C546F060F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		E2F36CDE067082B67370DF5B /* GratitudeLogWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = GratitudeLogWidget.entitlements; sourceTree = "<group>"; };
+		EE442A7B6628F80EB486EAE0 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		FB9E27C9B475FFE0B4D6B380 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9795FF6A998988AE37FC606B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				061162DB5F67857669001492 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		17662585733DDF2841972F70 = {
+			isa = PBXGroup;
+			children = (
+				B62B68D7F2FCDACB14FE5A8E /* GratitudeLog */,
+				A45116F8576A1F3D95896CF9 /* Widgets */,
+				D2EB939049A419681D67C60F /* Products */,
+				252335E1B6F00B233E6154DB /* Frameworks */,
+				883F6679BEE20B09A12CCA9B /* GratitudeLogUITests */,
+			);
+			sourceTree = "<group>";
+		};
+		1980959045DB6356FCA6B3B3 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				C523AA1A5C814C2A09E2A71A /* JournalViewModel.swift */,
+				1C76FAE19F076600005924A1 /* StoreViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		2412708FDDB8E83A7619764C /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				46431DBC3D6EF094325F11C1 /* GratitudeEntry.swift */,
+				012F2495BD8CE67B2FDF4E53 /* Mood.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		252335E1B6F00B233E6154DB /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7217D59CF95512E1E3452447 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		7217D59CF95512E1E3452447 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				FB9E27C9B475FFE0B4D6B380 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		883F6679BEE20B09A12CCA9B /* GratitudeLogUITests */ = {
+			isa = PBXGroup;
+			children = (
+				9ED1D98D3E9B1B6BFA1533BC /* GratitudeLogUITests.swift */,
+			);
+			name = GratitudeLogUITests;
+			path = GratitudeLogUITests;
+			sourceTree = "<group>";
+		};
+		A45116F8576A1F3D95896CF9 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				E2F36CDE067082B67370DF5B /* GratitudeLogWidget.entitlements */,
+				8FB35A4F8703E31F06E305F5 /* GratitudeWidget.swift */,
+				9F177F37D50AC6F1DEF870A8 /* GratitudeWidgetBundle.swift */,
+				523FFA7A25F8F218ECB55AD6 /* Info.plist */,
+			);
+			name = Widgets;
+			path = GratitudeLog/Widgets;
+			sourceTree = "<group>";
+		};
+		B590BC63798C80027A6D9B7A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				105E6B64528E8C23EBF153AA /* EntryDetailView.swift */,
+				025405BAEDA1E53AC1348B13 /* HistoryView.swift */,
+				E244870190A8F5AEAC9C9B75 /* OnboardingView.swift */,
+				524DD7CB3AE2232F5AFB3AEF /* PaywallView.swift */,
+				29E3C9493C99E62C45C666C0 /* SettingsView.swift */,
+				90A8FA8902ABC22A18F148C2 /* StatsView.swift */,
+				EE442A7B6628F80EB486EAE0 /* TodayView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B62B68D7F2FCDACB14FE5A8E /* GratitudeLog */ = {
+			isa = PBXGroup;
+			children = (
+				0AA345B899979A4F5B9D3D25 /* AppTypography.swift */,
+				BC15C82EF13866E78EAF3491 /* Assets.xcassets */,
+				8EF3E48324903F2BD7384A61 /* ContentView.swift */,
+				907BA6CC070D8022C3229981 /* GratitudeLog.entitlements */,
+				6CE658FC3046EE078FF018E2 /* GratitudeLogApp.swift */,
+				E27530EBD73DA91C546F060F /* Info.plist */,
+				7189F2501D4436EE22BF451A /* Theme.swift */,
+				2412708FDDB8E83A7619764C /* Models */,
+				1980959045DB6356FCA6B3B3 /* ViewModels */,
+				B590BC63798C80027A6D9B7A /* Views */,
+			);
+			path = GratitudeLog;
+			sourceTree = "<group>";
+		};
+		D2EB939049A419681D67C60F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D707FE8FE16A2EF6957D7420 /* GratitudeLog.app */,
+				045C683B10ECF1F574B3E0B0 /* GratitudeLogWidget.appex */,
+				2D52AEB59FF1B29488BC9481 /* GratitudeLogUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		48F2D1ED33027201FC1BE1CF /* GratitudeLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 38264E590B920CA1455CED7E /* Build configuration list for PBXNativeTarget "GratitudeLog" */;
+			buildPhases = (
+				2BD72FAFF5B5A3CE0DAA89DB /* Sources */,
+				484410A45D7DA13FC5D5FC10 /* Resources */,
+				9806CFCCDDE08EF50D69FF19 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				04D707861446395856D4320E /* PBXTargetDependency */,
+			);
+			name = GratitudeLog;
+			productName = GratitudeLog;
+			productReference = D707FE8FE16A2EF6957D7420 /* GratitudeLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		728553ECBA5A1DC9A6481B7B /* GratitudeLogWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 24AA08D9998CA5018AD0B63A /* Build configuration list for PBXNativeTarget "GratitudeLogWidget" */;
+			buildPhases = (
+				E84CA48D965E0F35036FC0D6 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GratitudeLogWidget;
+			productName = GratitudeLogWidget;
+			productReference = 045C683B10ECF1F574B3E0B0 /* GratitudeLogWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		FC66F1CF3A39C958E25EECB9 /* GratitudeLogUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66217DB15DEEABD48DE5DA2E /* Build configuration list for PBXNativeTarget "GratitudeLogUITests" */;
+			buildPhases = (
+				1A18F27F264B12720CE74467 /* Sources */,
+				9795FF6A998988AE37FC606B /* Frameworks */,
+				BA84EF505FE8B943B96B9109 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				94EB962D2E7BCB34D9ECCF2F /* PBXTargetDependency */,
+			);
+			name = GratitudeLogUITests;
+			productName = GratitudeLogUITests;
+			productReference = 2D52AEB59FF1B29488BC9481 /* GratitudeLogUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		85DD491152AB60C6634F479B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					48F2D1ED33027201FC1BE1CF = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					728553ECBA5A1DC9A6481B7B = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 256BF6B81AAB828AAE34AA7A /* Build configuration list for PBXProject "GratitudeLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 17662585733DDF2841972F70;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D2EB939049A419681D67C60F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				48F2D1ED33027201FC1BE1CF /* GratitudeLog */,
+				728553ECBA5A1DC9A6481B7B /* GratitudeLogWidget */,
+				FC66F1CF3A39C958E25EECB9 /* GratitudeLogUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		484410A45D7DA13FC5D5FC10 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A77A0342A89B726766ADAD83 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BA84EF505FE8B943B96B9109 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A18F27F264B12720CE74467 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				10AD1665F69221424EF12B96 /* GratitudeLogUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2BD72FAFF5B5A3CE0DAA89DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AE5AC6004C580BA430944A53 /* AppTypography.swift in Sources */,
+				39A9C682603DC4F5155F97A4 /* ContentView.swift in Sources */,
+				D0271A841C4199AC391B2FD5 /* EntryDetailView.swift in Sources */,
+				E8A1487E7A98D4B9937D0145 /* GratitudeEntry.swift in Sources */,
+				13AB97F3218DA3333CA48E7C /* GratitudeLogApp.swift in Sources */,
+				345A0DC089255735B0DEB3E2 /* HistoryView.swift in Sources */,
+				D4E916F168E22ECF66714AB7 /* JournalViewModel.swift in Sources */,
+				DB0FD6D13D3DD479507BF9EF /* Mood.swift in Sources */,
+				CF836E4B6606FEF404AF5AE0 /* OnboardingView.swift in Sources */,
+				6995851B082E6710BF0DD5FF /* PaywallView.swift in Sources */,
+				2997F835A9F37165CE8D37F5 /* SettingsView.swift in Sources */,
+				E84FA02F7220893FD3FDDF8C /* StatsView.swift in Sources */,
+				DF2587C802EECAC6AA8CBC03 /* StoreViewModel.swift in Sources */,
+				456EBCB1BF1A9FEA8AC21D90 /* Theme.swift in Sources */,
+				1DFCD256EF54F667F7F8DC59 /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E84CA48D965E0F35036FC0D6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E12D83CC92DDB7E69205E9CE /* GratitudeWidget.swift in Sources */,
+				DDCB2190B23FBC1E80283E0A /* GratitudeWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		04D707861446395856D4320E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 728553ECBA5A1DC9A6481B7B /* GratitudeLogWidget */;
+			targetProxy = 42A048408BFFE9A79F868834 /* PBXContainerItemProxy */;
+		};
+		94EB962D2E7BCB34D9ECCF2F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GratitudeLog;
+			target = 48F2D1ED33027201FC1BE1CF /* GratitudeLog */;
+			targetProxy = C69CF9D4696AEDAAC23E1A78 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1BA2089F31894B2F9A333DA7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GratitudeLog/GratitudeLog.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GratitudeLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		49052BF385556637B69A865C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		5E7CEC49AA075B5FCE3D177B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		6063403C8259411736E9BDD4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GratitudeLog/Widgets/GratitudeLogWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GratitudeLog/Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		65F033BC2BA60F2D7E2E6D2D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog.uitests;
+				PRODUCT_NAME = GratitudeLogUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = GratitudeLog;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AB84344827225D8DC67CA24C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GratitudeLog/Widgets/GratitudeLogWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GratitudeLog/Widgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog.widget;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C1E73B3371F28F0BC0E98882 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog.uitests;
+				PRODUCT_NAME = GratitudeLogUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = GratitudeLog;
+			};
+			name = Debug;
+		};
+		CFF01A3B1131AEFE1FDE2BF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = GratitudeLog/GratitudeLog.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = GratitudeLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.gratitudelog;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		24AA08D9998CA5018AD0B63A /* Build configuration list for PBXNativeTarget "GratitudeLogWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AB84344827225D8DC67CA24C /* Debug */,
+				6063403C8259411736E9BDD4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		256BF6B81AAB828AAE34AA7A /* Build configuration list for PBXProject "GratitudeLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E7CEC49AA075B5FCE3D177B /* Debug */,
+				49052BF385556637B69A865C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		38264E590B920CA1455CED7E /* Build configuration list for PBXNativeTarget "GratitudeLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1BA2089F31894B2F9A333DA7 /* Debug */,
+				CFF01A3B1131AEFE1FDE2BF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		66217DB15DEEABD48DE5DA2E /* Build configuration list for PBXNativeTarget "GratitudeLogUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				65F033BC2BA60F2D7E2E6D2D /* Release */,
+				C1E73B3371F28F0BC0E98882 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 85DD491152AB60C6634F479B /* Project object */;
+}

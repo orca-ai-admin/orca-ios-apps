@@ -1,0 +1,669 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02DC716529CF884D4DAB3EFA /* QuitSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16F6C96289BBF286DA898ACD /* QuitSession.swift */; };
+		1690CB2033D0E717C958B610 /* NicoFreeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8404F9A63FD64EA20A655198 /* NicoFreeWidget.swift */; };
+		1F298F157D4C36F703B90B43 /* MilestoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BA9E4AF14D6A57EDB8D00A0 /* MilestoneView.swift */; };
+		2127899F97039E0C844D5BCE /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFAFBB59AE2B5FD1926D869B /* OnboardingView.swift */; };
+		2421AF03077A7E134867215E /* ChartsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 103CAD7568A27DF70CD31021 /* ChartsView.swift */; };
+		33AA62E5AB104818FA193321 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB7605076AA52A403337243B /* NotificationService.swift */; };
+		392431D36889015025662E73 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = D61F0F84C51FDC23F3F7E95A /* Theme.swift */; };
+		57031641B14CDD7CDF03F7DE /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3452325B14EB026F7C7CB71C /* StoreService.swift */; };
+		6296B3637024B588E5C28AA6 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2DF7A86C359B614CBDA62E6F /* MainTabView.swift */; };
+		6D295B1BA5FEA499CF44C660 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3879664DF2048B8627CD9ECA /* Foundation.framework */; };
+		9116D69FEC2AD4DC91CEB8F4 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D01CDEC53AC0464FA80407FC /* PaywallView.swift */; };
+		AA2A50F39B1541A40E72896A /* UrgeToolsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CE918277FC2406BBA34296B /* UrgeToolsView.swift */; };
+		AABB1122334455667788CC02 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABB1122334455667788CC01 /* DesignSystem.swift */; };
+		B4B4000F2CF9D2DEE7AFE60D /* NicoFreeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DFAF25D0967CA01EDCB501D /* NicoFreeApp.swift */; };
+		B547D7E5C9D8A3FC5BCDDA07 /* CravingLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F022DAB10C1585502CBF3CD /* CravingLogView.swift */; };
+		BE47A1FB48C1950CCC76AB1B /* NicoFreeUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 020541912B33A84DCA103560 /* NicoFreeUITests.swift */; };
+		C3DD1E01AA89FDC548B93BBF /* QuitViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED892CA66D19F6B6A64275B /* QuitViewModel.swift */; };
+		CD260ADCF4E00C0EF912A21A /* HealthTimelineView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 537245AF0A3A9EDEDC312C14 /* HealthTimelineView.swift */; };
+		CF21207E3C5728EDB7FABA14 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF4263E679363A7A5923BF60 /* AppTypography.swift */; };
+		DACA6A57A896E0E9C8E8E7BC /* NicoFreeWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 850A555943A54AC6941F81D5 /* NicoFreeWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EF5B93E926B6D3856685AF77 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A6F07ED3118AFC86EF369DC0 /* ProfileView.swift */; };
+		F7D69289991718C2DE8EE857 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F124BB104E7E5E5DA07B10F /* DashboardView.swift */; };
+		F7DF3CE3D12ECF5D072371B5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 88AEFB5B3CFEBCF8A55EF277 /* Assets.xcassets */; };
+		FC93DF6A128E41EC0849F3E2 /* NRTTrackerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45B305D52E7E6038B19223C8 /* NRTTrackerView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		5FA3DED328CD098C76C122BF /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38E4D9AE1FFA03DB9F14D643 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7514D4F73B8DC2DAAB60AD08;
+			remoteInfo = NicoFree;
+		};
+		9ABF93A01A46C2C3CD6D7986 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38E4D9AE1FFA03DB9F14D643 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A910ADC47CFDEC274570322B;
+			remoteInfo = NicoFreeWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		950D662E7043C5A61EDD2BF2 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				DACA6A57A896E0E9C8E8E7BC /* NicoFreeWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		020541912B33A84DCA103560 /* NicoFreeUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NicoFreeUITests.swift; path = ./NicoFreeUITests/NicoFreeUITests.swift; sourceTree = "<group>"; };
+		103CAD7568A27DF70CD31021 /* ChartsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartsView.swift; sourceTree = "<group>"; };
+		16F6C96289BBF286DA898ACD /* QuitSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuitSession.swift; sourceTree = "<group>"; };
+		2200F3AB331F8555F8D00407 /* NicoFree.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = NicoFree.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2DF7A86C359B614CBDA62E6F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3452325B14EB026F7C7CB71C /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
+		3879664DF2048B8627CD9ECA /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3BA9E4AF14D6A57EDB8D00A0 /* MilestoneView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MilestoneView.swift; sourceTree = "<group>"; };
+		3F022DAB10C1585502CBF3CD /* CravingLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CravingLogView.swift; sourceTree = "<group>"; };
+		45B305D52E7E6038B19223C8 /* NRTTrackerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NRTTrackerView.swift; sourceTree = "<group>"; };
+		537245AF0A3A9EDEDC312C14 /* HealthTimelineView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthTimelineView.swift; sourceTree = "<group>"; };
+		6ED892CA66D19F6B6A64275B /* QuitViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuitViewModel.swift; sourceTree = "<group>"; };
+		6F124BB104E7E5E5DA07B10F /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		7A35F10B805E9AB05FD66D2E /* NicoFreeUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NicoFreeUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8404F9A63FD64EA20A655198 /* NicoFreeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NicoFreeWidget.swift; sourceTree = "<group>"; };
+		850A555943A54AC6941F81D5 /* NicoFreeWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = NicoFreeWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		88AEFB5B3CFEBCF8A55EF277 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8A97989B5C827EA6D8C901F7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8DFAF25D0967CA01EDCB501D /* NicoFreeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NicoFreeApp.swift; sourceTree = "<group>"; };
+		9CE918277FC2406BBA34296B /* UrgeToolsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UrgeToolsView.swift; sourceTree = "<group>"; };
+		A6F07ED3118AFC86EF369DC0 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		AABB1122334455667788CC01 /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		BB7605076AA52A403337243B /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		C40182944F5A559EDB911419 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		D01CDEC53AC0464FA80407FC /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		D61F0F84C51FDC23F3F7E95A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		DF4263E679363A7A5923BF60 /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		FFAFBB59AE2B5FD1926D869B /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A122257D6DB39DD84510A336 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6D295B1BA5FEA499CF44C660 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3510C3BB7E3B6F6FC022B971 = {
+			isa = PBXGroup;
+			children = (
+				F72E1BD5D4B7D0B0AA71ABA8 /* NicoFree */,
+				E968F49ABBD72FF3F12057F6 /* NicoFreeWidget */,
+				F8B8499A41651E99CAC21077 /* Products */,
+				E9FCCC8B1E92093F50E6916F /* Frameworks */,
+				57D2E4D74E3EB2C8EA256FC6 /* NicoFreeUITests */,
+			);
+			sourceTree = "<group>";
+		};
+		372418DE4EEC96577BF32244 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6ED892CA66D19F6B6A64275B /* QuitViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3CF6250585069032F0DB85A3 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				103CAD7568A27DF70CD31021 /* ChartsView.swift */,
+				3F022DAB10C1585502CBF3CD /* CravingLogView.swift */,
+				6F124BB104E7E5E5DA07B10F /* DashboardView.swift */,
+				537245AF0A3A9EDEDC312C14 /* HealthTimelineView.swift */,
+				3BA9E4AF14D6A57EDB8D00A0 /* MilestoneView.swift */,
+				45B305D52E7E6038B19223C8 /* NRTTrackerView.swift */,
+				FFAFBB59AE2B5FD1926D869B /* OnboardingView.swift */,
+				D01CDEC53AC0464FA80407FC /* PaywallView.swift */,
+				A6F07ED3118AFC86EF369DC0 /* ProfileView.swift */,
+				9CE918277FC2406BBA34296B /* UrgeToolsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		57D2E4D74E3EB2C8EA256FC6 /* NicoFreeUITests */ = {
+			isa = PBXGroup;
+			children = (
+				020541912B33A84DCA103560 /* NicoFreeUITests.swift */,
+			);
+			name = NicoFreeUITests;
+			path = NicoFreeUITests;
+			sourceTree = "<group>";
+		};
+		692A335425803908129D9D63 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BB7605076AA52A403337243B /* NotificationService.swift */,
+				3452325B14EB026F7C7CB71C /* StoreService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A60818BD19BEE59941793289 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				3879664DF2048B8627CD9ECA /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CEC951381922575B4F9C0FD0 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				16F6C96289BBF286DA898ACD /* QuitSession.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E968F49ABBD72FF3F12057F6 /* NicoFreeWidget */ = {
+			isa = PBXGroup;
+			children = (
+				C40182944F5A559EDB911419 /* Info.plist */,
+				8404F9A63FD64EA20A655198 /* NicoFreeWidget.swift */,
+			);
+			name = NicoFreeWidget;
+			path = Sources/NicoFreeWidget;
+			sourceTree = "<group>";
+		};
+		E9FCCC8B1E92093F50E6916F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A60818BD19BEE59941793289 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F72E1BD5D4B7D0B0AA71ABA8 /* NicoFree */ = {
+			isa = PBXGroup;
+			children = (
+				AABB1122334455667788CC01 /* DesignSystem.swift */,
+				DF4263E679363A7A5923BF60 /* AppTypography.swift */,
+				88AEFB5B3CFEBCF8A55EF277 /* Assets.xcassets */,
+				8A97989B5C827EA6D8C901F7 /* Info.plist */,
+				2DF7A86C359B614CBDA62E6F /* MainTabView.swift */,
+				8DFAF25D0967CA01EDCB501D /* NicoFreeApp.swift */,
+				D61F0F84C51FDC23F3F7E95A /* Theme.swift */,
+				CEC951381922575B4F9C0FD0 /* Models */,
+				692A335425803908129D9D63 /* Services */,
+				372418DE4EEC96577BF32244 /* ViewModels */,
+				3CF6250585069032F0DB85A3 /* Views */,
+			);
+			name = NicoFree;
+			path = Sources/NicoFree;
+			sourceTree = "<group>";
+		};
+		F8B8499A41651E99CAC21077 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2200F3AB331F8555F8D00407 /* NicoFree.app */,
+				850A555943A54AC6941F81D5 /* NicoFreeWidget.appex */,
+				7A35F10B805E9AB05FD66D2E /* NicoFreeUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		370FB8DBFA3E8D8EC733C436 /* NicoFreeUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 59B792CF626B1251AD8D2561 /* Build configuration list for PBXNativeTarget "NicoFreeUITests" */;
+			buildPhases = (
+				4E64F55B6FF37C9EDFB4B3E2 /* Sources */,
+				A122257D6DB39DD84510A336 /* Frameworks */,
+				F519873B7905F24B734363A5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7FC1B16363FBA7FAE73E413E /* PBXTargetDependency */,
+			);
+			name = NicoFreeUITests;
+			productName = NicoFreeUITests;
+			productReference = 7A35F10B805E9AB05FD66D2E /* NicoFreeUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		7514D4F73B8DC2DAAB60AD08 /* NicoFree */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F25EE8516F76064D9E811050 /* Build configuration list for PBXNativeTarget "NicoFree" */;
+			buildPhases = (
+				9E0C37CCE8D1EBA55303B3B1 /* Sources */,
+				E5F5D395D84833EE8C3BFABB /* Resources */,
+				950D662E7043C5A61EDD2BF2 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3DD065E3072CC927931F8C3E /* PBXTargetDependency */,
+			);
+			name = NicoFree;
+			productName = NicoFree;
+			productReference = 2200F3AB331F8555F8D00407 /* NicoFree.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A910ADC47CFDEC274570322B /* NicoFreeWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B144B6BB018643E8EF35983C /* Build configuration list for PBXNativeTarget "NicoFreeWidget" */;
+			buildPhases = (
+				2E99CA615A0FD416C667F554 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NicoFreeWidget;
+			productName = NicoFreeWidget;
+			productReference = 850A555943A54AC6941F81D5 /* NicoFreeWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		38E4D9AE1FFA03DB9F14D643 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					7514D4F73B8DC2DAAB60AD08 = {
+						DevelopmentTeam = "";
+					};
+					A910ADC47CFDEC274570322B = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = 0783B128B096B31D12D6B546 /* Build configuration list for PBXProject "NicoFree" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 3510C3BB7E3B6F6FC022B971;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = F8B8499A41651E99CAC21077 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7514D4F73B8DC2DAAB60AD08 /* NicoFree */,
+				A910ADC47CFDEC274570322B /* NicoFreeWidget */,
+				370FB8DBFA3E8D8EC733C436 /* NicoFreeUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E5F5D395D84833EE8C3BFABB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F7DF3CE3D12ECF5D072371B5 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F519873B7905F24B734363A5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2E99CA615A0FD416C667F554 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1690CB2033D0E717C958B610 /* NicoFreeWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4E64F55B6FF37C9EDFB4B3E2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE47A1FB48C1950CCC76AB1B /* NicoFreeUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9E0C37CCE8D1EBA55303B3B1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AABB1122334455667788CC02 /* DesignSystem.swift in Sources */,
+				CF21207E3C5728EDB7FABA14 /* AppTypography.swift in Sources */,
+				2421AF03077A7E134867215E /* ChartsView.swift in Sources */,
+				B547D7E5C9D8A3FC5BCDDA07 /* CravingLogView.swift in Sources */,
+				F7D69289991718C2DE8EE857 /* DashboardView.swift in Sources */,
+				CD260ADCF4E00C0EF912A21A /* HealthTimelineView.swift in Sources */,
+				6296B3637024B588E5C28AA6 /* MainTabView.swift in Sources */,
+				1F298F157D4C36F703B90B43 /* MilestoneView.swift in Sources */,
+				FC93DF6A128E41EC0849F3E2 /* NRTTrackerView.swift in Sources */,
+				B4B4000F2CF9D2DEE7AFE60D /* NicoFreeApp.swift in Sources */,
+				33AA62E5AB104818FA193321 /* NotificationService.swift in Sources */,
+				2127899F97039E0C844D5BCE /* OnboardingView.swift in Sources */,
+				9116D69FEC2AD4DC91CEB8F4 /* PaywallView.swift in Sources */,
+				EF5B93E926B6D3856685AF77 /* ProfileView.swift in Sources */,
+				02DC716529CF884D4DAB3EFA /* QuitSession.swift in Sources */,
+				C3DD1E01AA89FDC548B93BBF /* QuitViewModel.swift in Sources */,
+				57031641B14CDD7CDF03F7DE /* StoreService.swift in Sources */,
+				392431D36889015025662E73 /* Theme.swift in Sources */,
+				AA2A50F39B1541A40E72896A /* UrgeToolsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3DD065E3072CC927931F8C3E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A910ADC47CFDEC274570322B /* NicoFreeWidget */;
+			targetProxy = 9ABF93A01A46C2C3CD6D7986 /* PBXContainerItemProxy */;
+		};
+		7FC1B16363FBA7FAE73E413E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NicoFree;
+			target = 7514D4F73B8DC2DAAB60AD08 /* NicoFree */;
+			targetProxy = 5FA3DED328CD098C76C122BF /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		054A72502B16ACE5DE6F84C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		1F1AC58C63423DB083501042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = NicoFree;
+			};
+			name = Debug;
+		};
+		6981E98FDEB3F9A4912785F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/NicoFreeWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree.widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8F2E1C6A2DA086EB08F14FBF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		ADC07C77B95D6F39200E3560 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/NicoFree/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B5E0EF0F044AA444789A6E79 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/NicoFreeWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree.widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C0FC30BE103219FF41BF48FC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = NicoFree;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F11C748ECC2BB9CD4976B4FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/NicoFree/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.nicofree;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0783B128B096B31D12D6B546 /* Build configuration list for PBXProject "NicoFree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F2E1C6A2DA086EB08F14FBF /* Debug */,
+				054A72502B16ACE5DE6F84C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		59B792CF626B1251AD8D2561 /* Build configuration list for PBXNativeTarget "NicoFreeUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C0FC30BE103219FF41BF48FC /* Release */,
+				1F1AC58C63423DB083501042 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B144B6BB018643E8EF35983C /* Build configuration list for PBXNativeTarget "NicoFreeWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6981E98FDEB3F9A4912785F6 /* Debug */,
+				B5E0EF0F044AA444789A6E79 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F25EE8516F76064D9E811050 /* Build configuration list for PBXNativeTarget "NicoFree" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F11C748ECC2BB9CD4976B4FD /* Debug */,
+				ADC07C77B95D6F39200E3560 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 38E4D9AE1FFA03DB9F14D643 /* Project object */;
+}

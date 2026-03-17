@@ -1,0 +1,681 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0B3D5149D3A8D0F535D7337B /* HydroLogUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F6D1E6A3C9E10E412F14B33 /* HydroLogUITests.swift */; };
+		2161C2518D6023D04AC31445 /* AppTypography.swift in Sources */ = {isa = PBXBuildFile; fileRef = 636A885A2A97C26A6DD71A7E /* AppTypography.swift */; };
+		42EFF13EE6A3F0EF53174976 /* UserProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69248F80DA15F27E8891978 /* UserProfile.swift */; };
+		4326BADDAAAD078503F52902 /* StoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 676FC69046590D32087FCC99 /* StoreService.swift */; };
+		43B3D311CAF7A40B0404FF08 /* HydroLogApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C697FBE9F85E271E3F55ED48 /* HydroLogApp.swift */; };
+		44F015A0F218F6EA9B9FF633 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B7A058D223A08AB191E871E /* ContentView.swift */; };
+		70BE70FB486AD8318CCCD057 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1102BCBEB185FC53DE2EA2C1 /* NotificationService.swift */; };
+		736743687D1020470D7BF59B /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 353ADF8A100C545C10074CC2 /* HomeViewModel.swift */; };
+		958AC5B87B7D2B85DEC99578 /* WaterEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5D7CD3013254067D45C8FFCF /* WaterEntry.swift */; };
+		9A91B57979B787463F27EE77 /* HydroLogWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07AA67CA30ED0F20E2A8322A /* HydroLogWidget.swift */; };
+		A73C3EA8CDA36C9B06F8FE08 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE9090192E4AA57BC409F377 /* HistoryView.swift */; };
+		AFACE126AF3FA98FF3542DDD /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD020DB39536FCC58C5A62A3 /* HomeView.swift */; };
+		BA45D316823B8863E75EC5CB /* HydroLogWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A9C2601C0D83C460CDF17CDE /* HydroLogWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		C27E7D5DA489D1ABBA39351B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AEF42DB704E110DDCF22FAB8 /* Foundation.framework */; };
+		C2ED8AE4F16701FAA55F5E37 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D78E87DE1E2401C980E644F /* DesignSystem.swift */; };
+		C793DBE2BAF009604454B17A /* HistoryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EC117198B3CC6E314DDF7B8 /* HistoryViewModel.swift */; };
+		CD4345290609D5AC5863A1B0 /* WaterDropView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B60846CF4B4BFDD350D5758B /* WaterDropView.swift */; };
+		D2A0C1BB463807A020B6A00B /* HydroLogWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C068A8005CCDEBB9667525C /* HydroLogWidgetBundle.swift */; };
+		D3246E2333E8F29E5F7C48CC /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8F30AD3DD4F624FD05DF429 /* OnboardingView.swift */; };
+		D36337B1FFBDA4455F61F039 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09A21072931C4D94B4452638 /* PaywallView.swift */; };
+		D36FA2D875D3A36BEA2EE624 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18DB74D7EA19B27D20F698F5 /* SettingsView.swift */; };
+		E1C5FBD296A67AF7A9F69700 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 761339D728FA14DBA55BEF92 /* Assets.xcassets */; };
+		EF1E6C3E0F8F7D8A24F0C57D /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13B55F7B7980FC5F812F8BBA /* MainTabView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1AF4D60C82A09FA916DEE0EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6D50048FBF40CD2D54F3B64A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4DE3455E52BC9A277155AA78;
+			remoteInfo = HydroLog;
+		};
+		B1ABF7BC8D2DFAB9AF3517E8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6D50048FBF40CD2D54F3B64A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C89F6695C4FFB9D7B04DD60A;
+			remoteInfo = HydroLogWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9E53354194B7FA12DFA757D7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BA45D316823B8863E75EC5CB /* HydroLogWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		07AA67CA30ED0F20E2A8322A /* HydroLogWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydroLogWidget.swift; sourceTree = "<group>"; };
+		09A21072931C4D94B4452638 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		0D78E87DE1E2401C980E644F /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		1102BCBEB185FC53DE2EA2C1 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		13B55F7B7980FC5F812F8BBA /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		18DB74D7EA19B27D20F698F5 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		1C068A8005CCDEBB9667525C /* HydroLogWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydroLogWidgetBundle.swift; sourceTree = "<group>"; };
+		1EC117198B3CC6E314DDF7B8 /* HistoryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryViewModel.swift; sourceTree = "<group>"; };
+		1F52E231D8676A7BEAB2A125 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		1F6D1E6A3C9E10E412F14B33 /* HydroLogUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HydroLogUITests.swift; path = ./HydroLogUITests/HydroLogUITests.swift; sourceTree = "<group>"; };
+		353ADF8A100C545C10074CC2 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		5D7CD3013254067D45C8FFCF /* WaterEntry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterEntry.swift; sourceTree = "<group>"; };
+		636A885A2A97C26A6DD71A7E /* AppTypography.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTypography.swift; sourceTree = "<group>"; };
+		676FC69046590D32087FCC99 /* StoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreService.swift; sourceTree = "<group>"; };
+		761339D728FA14DBA55BEF92 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7B7A058D223A08AB191E871E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		8E0EF4BE52512AB682D72AA0 /* HydroLogWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HydroLogWidget.entitlements; sourceTree = "<group>"; };
+		98742F8884CB23B906A51625 /* HydroLog.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = HydroLog.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A9C2601C0D83C460CDF17CDE /* HydroLogWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = HydroLogWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AB0F73E4717577079D1DD9AB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		AD020DB39536FCC58C5A62A3 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		AEF42DB704E110DDCF22FAB8 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		B148C7EF1588107155F9369D /* HydroLogUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HydroLogUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B60846CF4B4BFDD350D5758B /* WaterDropView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WaterDropView.swift; sourceTree = "<group>"; };
+		C697FBE9F85E271E3F55ED48 /* HydroLogApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HydroLogApp.swift; sourceTree = "<group>"; };
+		D0128EE6E95584FE60CC9966 /* HydroLog.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HydroLog.entitlements; sourceTree = "<group>"; };
+		EE9090192E4AA57BC409F377 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		F69248F80DA15F27E8891978 /* UserProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProfile.swift; sourceTree = "<group>"; };
+		F8F30AD3DD4F624FD05DF429 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		314CCEFA12344C1315C41FBC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C27E7D5DA489D1ABBA39351B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		15161B49C461B4C495C5D817 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE9090192E4AA57BC409F377 /* HistoryView.swift */,
+				AD020DB39536FCC58C5A62A3 /* HomeView.swift */,
+				F8F30AD3DD4F624FD05DF429 /* OnboardingView.swift */,
+				09A21072931C4D94B4452638 /* PaywallView.swift */,
+				18DB74D7EA19B27D20F698F5 /* SettingsView.swift */,
+				E2747C14C151D55F0905B4D2 /* Components */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		1DFE6CA3010183811DD61DBA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				F69248F80DA15F27E8891978 /* UserProfile.swift */,
+				5D7CD3013254067D45C8FFCF /* WaterEntry.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		4A05D4F3BC94C172C94D2CA0 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1102BCBEB185FC53DE2EA2C1 /* NotificationService.swift */,
+				676FC69046590D32087FCC99 /* StoreService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		54100C6634556DF32E6EED95 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				98742F8884CB23B906A51625 /* HydroLog.app */,
+				A9C2601C0D83C460CDF17CDE /* HydroLogWidget.appex */,
+				B148C7EF1588107155F9369D /* HydroLogUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		5E5027A6FE36093BABF35769 = {
+			isa = PBXGroup;
+			children = (
+				A42CEF3FC0702A0DE29FBB83 /* HydroLog */,
+				CFD1F6B7B8187E1E7F3C37E4 /* HydroLogWidget */,
+				54100C6634556DF32E6EED95 /* Products */,
+				7B3FCA4850F8DE737F84D177 /* Frameworks */,
+				D78B03125365B87D79E98D04 /* HydroLogUITests */,
+			);
+			sourceTree = "<group>";
+		};
+		7B3FCA4850F8DE737F84D177 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D7C1660D9097846D2CB794DC /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8FE9C5EE21483CC10DFD9F41 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				1EC117198B3CC6E314DDF7B8 /* HistoryViewModel.swift */,
+				353ADF8A100C545C10074CC2 /* HomeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A42CEF3FC0702A0DE29FBB83 /* HydroLog */ = {
+			isa = PBXGroup;
+			children = (
+				636A885A2A97C26A6DD71A7E /* AppTypography.swift */,
+				761339D728FA14DBA55BEF92 /* Assets.xcassets */,
+				7B7A058D223A08AB191E871E /* ContentView.swift */,
+				0D78E87DE1E2401C980E644F /* DesignSystem.swift */,
+				D0128EE6E95584FE60CC9966 /* HydroLog.entitlements */,
+				C697FBE9F85E271E3F55ED48 /* HydroLogApp.swift */,
+				1F52E231D8676A7BEAB2A125 /* Info.plist */,
+				13B55F7B7980FC5F812F8BBA /* MainTabView.swift */,
+				1DFE6CA3010183811DD61DBA /* Models */,
+				4A05D4F3BC94C172C94D2CA0 /* Services */,
+				8FE9C5EE21483CC10DFD9F41 /* ViewModels */,
+				15161B49C461B4C495C5D817 /* Views */,
+			);
+			name = HydroLog;
+			path = Sources/HydroLog;
+			sourceTree = "<group>";
+		};
+		CFD1F6B7B8187E1E7F3C37E4 /* HydroLogWidget */ = {
+			isa = PBXGroup;
+			children = (
+				8E0EF4BE52512AB682D72AA0 /* HydroLogWidget.entitlements */,
+				07AA67CA30ED0F20E2A8322A /* HydroLogWidget.swift */,
+				1C068A8005CCDEBB9667525C /* HydroLogWidgetBundle.swift */,
+				AB0F73E4717577079D1DD9AB /* Info.plist */,
+			);
+			name = HydroLogWidget;
+			path = Sources/HydroLogWidget;
+			sourceTree = "<group>";
+		};
+		D78B03125365B87D79E98D04 /* HydroLogUITests */ = {
+			isa = PBXGroup;
+			children = (
+				1F6D1E6A3C9E10E412F14B33 /* HydroLogUITests.swift */,
+			);
+			name = HydroLogUITests;
+			path = HydroLogUITests;
+			sourceTree = "<group>";
+		};
+		D7C1660D9097846D2CB794DC /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				AEF42DB704E110DDCF22FAB8 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		E2747C14C151D55F0905B4D2 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B60846CF4B4BFDD350D5758B /* WaterDropView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2ABDEE6AC9A53BB577B7B1F2 /* HydroLogUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DAECA8CCE132033B9DE40273 /* Build configuration list for PBXNativeTarget "HydroLogUITests" */;
+			buildPhases = (
+				5F23D2326931D9528E8C82EF /* Sources */,
+				314CCEFA12344C1315C41FBC /* Frameworks */,
+				B5EAF63A2DEE1A37D401A246 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F7E1E63423FCB08F31B33AFF /* PBXTargetDependency */,
+			);
+			name = HydroLogUITests;
+			productName = HydroLogUITests;
+			productReference = B148C7EF1588107155F9369D /* HydroLogUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4DE3455E52BC9A277155AA78 /* HydroLog */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 47790AB53E5F690BE7557633 /* Build configuration list for PBXNativeTarget "HydroLog" */;
+			buildPhases = (
+				0C7F3323120DE8782EF45692 /* Sources */,
+				941C63DB242B678B2063D184 /* Resources */,
+				9E53354194B7FA12DFA757D7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				758F1E40E55D4AF5A37959AF /* PBXTargetDependency */,
+			);
+			name = HydroLog;
+			productName = HydroLog;
+			productReference = 98742F8884CB23B906A51625 /* HydroLog.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C89F6695C4FFB9D7B04DD60A /* HydroLogWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C6E184271151D98653E5B98F /* Build configuration list for PBXNativeTarget "HydroLogWidget" */;
+			buildPhases = (
+				3C3C936CAE1A2582D1218FA2 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HydroLogWidget;
+			productName = HydroLogWidget;
+			productReference = A9C2601C0D83C460CDF17CDE /* HydroLogWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6D50048FBF40CD2D54F3B64A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4DE3455E52BC9A277155AA78 = {
+						DevelopmentTeam = "";
+					};
+					C89F6695C4FFB9D7B04DD60A = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = BED0C5CE39B28A6156FA38FB /* Build configuration list for PBXProject "HydroLog" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 5E5027A6FE36093BABF35769;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 54100C6634556DF32E6EED95 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4DE3455E52BC9A277155AA78 /* HydroLog */,
+				C89F6695C4FFB9D7B04DD60A /* HydroLogWidget */,
+				2ABDEE6AC9A53BB577B7B1F2 /* HydroLogUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		941C63DB242B678B2063D184 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1C5FBD296A67AF7A9F69700 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B5EAF63A2DEE1A37D401A246 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0C7F3323120DE8782EF45692 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2161C2518D6023D04AC31445 /* AppTypography.swift in Sources */,
+				44F015A0F218F6EA9B9FF633 /* ContentView.swift in Sources */,
+				C2ED8AE4F16701FAA55F5E37 /* DesignSystem.swift in Sources */,
+				A73C3EA8CDA36C9B06F8FE08 /* HistoryView.swift in Sources */,
+				C793DBE2BAF009604454B17A /* HistoryViewModel.swift in Sources */,
+				AFACE126AF3FA98FF3542DDD /* HomeView.swift in Sources */,
+				736743687D1020470D7BF59B /* HomeViewModel.swift in Sources */,
+				43B3D311CAF7A40B0404FF08 /* HydroLogApp.swift in Sources */,
+				EF1E6C3E0F8F7D8A24F0C57D /* MainTabView.swift in Sources */,
+				70BE70FB486AD8318CCCD057 /* NotificationService.swift in Sources */,
+				D3246E2333E8F29E5F7C48CC /* OnboardingView.swift in Sources */,
+				D36337B1FFBDA4455F61F039 /* PaywallView.swift in Sources */,
+				D36FA2D875D3A36BEA2EE624 /* SettingsView.swift in Sources */,
+				4326BADDAAAD078503F52902 /* StoreService.swift in Sources */,
+				42EFF13EE6A3F0EF53174976 /* UserProfile.swift in Sources */,
+				CD4345290609D5AC5863A1B0 /* WaterDropView.swift in Sources */,
+				958AC5B87B7D2B85DEC99578 /* WaterEntry.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3C3C936CAE1A2582D1218FA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9A91B57979B787463F27EE77 /* HydroLogWidget.swift in Sources */,
+				D2A0C1BB463807A020B6A00B /* HydroLogWidgetBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5F23D2326931D9528E8C82EF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0B3D5149D3A8D0F535D7337B /* HydroLogUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		758F1E40E55D4AF5A37959AF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C89F6695C4FFB9D7B04DD60A /* HydroLogWidget */;
+			targetProxy = B1ABF7BC8D2DFAB9AF3517E8 /* PBXContainerItemProxy */;
+		};
+		F7E1E63423FCB08F31B33AFF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = HydroLog;
+			target = 4DE3455E52BC9A277155AA78 /* HydroLog */;
+			targetProxy = 1AF4D60C82A09FA916DEE0EB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		335FE31A33138F261591DE4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/HydroLogWidget/HydroLogWidget.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/HydroLogWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog.widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		63010DBA8D4044253275BB3A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/HydroLog/HydroLog.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/HydroLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		73D2BE7E52CF1F868BF4C8BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		75BE470DDAF178986FAF3DAF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = HydroLog;
+			};
+			name = Debug;
+		};
+		9A2EF80B07E321307293A2E5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/HydroLog/HydroLog.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/HydroLog/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9EFD9BBB83E313162D25F8D0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGN_ENTITLEMENTS = Sources/HydroLogWidget/HydroLogWidget.entitlements;
+				CODE_SIGN_IDENTITY = "";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = Sources/HydroLogWidget/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog.widget;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A2A309DEB7420712F42B6327 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.orcaai.hydrolog.uitests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_TARGET_NAME = HydroLog;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B6175D7D841BED2E8EFC56C2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		47790AB53E5F690BE7557633 /* Build configuration list for PBXNativeTarget "HydroLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9A2EF80B07E321307293A2E5 /* Debug */,
+				63010DBA8D4044253275BB3A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BED0C5CE39B28A6156FA38FB /* Build configuration list for PBXProject "HydroLog" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73D2BE7E52CF1F868BF4C8BF /* Debug */,
+				B6175D7D841BED2E8EFC56C2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C6E184271151D98653E5B98F /* Build configuration list for PBXNativeTarget "HydroLogWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9EFD9BBB83E313162D25F8D0 /* Debug */,
+				335FE31A33138F261591DE4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DAECA8CCE132033B9DE40273 /* Build configuration list for PBXNativeTarget "HydroLogUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A2A309DEB7420712F42B6327 /* Release */,
+				75BE470DDAF178986FAF3DAF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6D50048FBF40CD2D54F3B64A /* Project object */;
+}

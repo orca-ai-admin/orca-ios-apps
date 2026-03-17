@@ -1,0 +1,52 @@
+name: PomodoroFlow
+options:
+  bundleIdPrefix: com.pomodoroflow
+  deploymentTarget:
+    iOS: "17.0"
+  xcodeVersion: "15"
+
+settings:
+  base:
+    SWIFT_VERSION: 5.9
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+
+targets:
+  PomodoroFlow:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: PomodoroFlow
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pomodoroflow.app
+        INFOPLIST_FILE: PomodoroFlow/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+        ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES: YES
+    entitlements:
+      path: PomodoroFlow/PomodoroFlow.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.pomodoroflow
+    dependencies:
+      - target: PomodoroFlowWidget
+        embed: true
+
+  PomodoroFlowWidget:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: PomodoroFlowWidget
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.pomodoroflow.app.widget
+        INFOPLIST_FILE: PomodoroFlowWidget/Info.plist
+        CODE_SIGN_STYLE: Automatic
+        DEVELOPMENT_TEAM: ""
+    entitlements:
+      path: PomodoroFlowWidget/PomodoroFlowWidget.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.pomodoroflow

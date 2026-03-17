@@ -1,0 +1,28 @@
+default_platform(:ios)
+
+platform :ios do
+  desc "Submit to App Store"
+  lane :release do
+    build_app(
+      project: "NicoFree.xcodeproj",
+      scheme: "NicoFree",
+      export_method: "app-store",
+      clean: true
+    )
+    upload_to_app_store(
+      skip_metadata: false,
+      skip_screenshots: false,
+      force: true
+    )
+  end
+
+  desc "Build only"
+  lane :build do
+    build_app(
+      project: "NicoFree.xcodeproj",
+      scheme: "NicoFree",
+      export_method: "app-store",
+      clean: true
+    )
+  end
+end

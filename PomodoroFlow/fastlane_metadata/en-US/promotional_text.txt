@@ -1,0 +1,1 @@
+New: Custom interval lengths and session goals added. Set your flow, own your day.
